@@ -5,10 +5,12 @@
             <key name="hide_services_from_shop" />
             <key name="hide_services_from_search" />
             <key name="hide_service_shops_from_listing" />
+            <key name="filter_categories_by_listing_type" />
         </key>
     </admin-texts>
     <custom-fields>
         <custom-field action="copy">_dokan_listing_type</custom-field>
+        <custom-field action="copy">_cds_category_type</custom-field>
     </custom-fields>
     <shortcodes>
         <shortcode>

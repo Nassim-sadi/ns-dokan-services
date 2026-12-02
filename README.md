@@ -18,9 +18,10 @@ NS Dokan Services turns your Dokan marketplace into a hybrid store / services ma
 - **Service listings** — service products are tagged automatically, hidden from shop/search and made unpurchasable.
 - **Call / Email CTA** — replaces the add-to-cart button on service listings.
 - **Services shops page** — assign any page as the services stores listing; service shops are hidden from other store listings.
+- **Service categories** — mark product categories for services and filter listing forms and archive dropdowns by listing type.
 - **Reusable services loop** — `[cds_services]` shortcode and `cds_get_service_products()` helper.
 - **Translation ready** — text domain `camalg-services`, `.pot` file included, Polylang-aware page detection, `wpml-config.xml` for WPML.
-- **French Dokan dashboard** — the official Dokan French translation (`.mo`/`.po` + React JSON files) is bundled and auto-installed on activation, so the whole vendor dashboard renders in French (PHP and React parts).
+- **French Dokan dashboard** — the official Dokan French translation (`.mo`/`.po` + React JSON files) is bundled and auto-installed on activation.
 
 ## Installation
 
@@ -28,18 +29,24 @@ NS Dokan Services turns your Dokan marketplace into a hybrid store / services ma
 2. Activate the plugin through the *Plugins* screen in WordPress.
 3. Go to **WooCommerce → NS Dokan Services** and assign the page that should list service shops.
 4. Existing vendors are backfilled as "Store" on activation; the choice is made per-vendor at registration.
+5. In **Products → Categories**, mark service categories. Existing categories remain product categories unless explicitly marked.
 
 ## Frequently Asked Questions
 
 ### Why are my services invisible on the shop page?
 
-Service listings are tagged with `_dokan_listing_type = service` and excluded from shop, archives and search (all toggled in **WooCommerce → NS Dokan Services**). They appear on the page you assign as the services shops page.
+Service listings are tagged with `_dokan_listing_type = service` and excluded from shop, archives and search (all toggled in **WooCommerce → NS Dokan Services**). They appear on the page assigned as the services shops listing.
 
 ### Can a vendor switch between Store and Service provider?
 
 Not in v1. The choice is made at registration.
 
 ## Changelog
+
+### Unreleased
+
+- Add product/service category types, filtering in product editors and archive category queries, and bulk category type actions.
+- Add category-filtering setting default for existing installs, clean category term metadata on uninstall, and register it with WPML.
 
 ### 1.4.1
 
