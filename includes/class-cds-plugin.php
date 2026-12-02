@@ -77,7 +77,7 @@ final class CDS_Plugin {
 	 * @return bool
 	 */
 	private function dependencies_ok() {
-		return class_exists( 'WooCommerce' ) && ( class_exists( 'WeDevs\Dokan\Vendor\Vendor' ) || defined( 'DOKAN_PLUGIN_VERSION' ) );
+		return class_exists( 'WooCommerce' ) && ( class_exists( 'WeDevs\\Dokan\\Vendor\\Vendor' ) || defined( 'DOKAN_PLUGIN_VERSION' ) );
 	}
 
 	/**
@@ -102,6 +102,7 @@ final class CDS_Plugin {
 			'CDS_Settings'        => 'class-cds-settings.php',
 			'CDS_Registration'    => 'class-cds-registration.php',
 			'CDS_Listing'         => 'class-cds-listing.php',
+			'CDS_Categories'      => 'class-cds-categories.php',
 			'CDS_Vendor_Listing'  => 'class-cds-vendor-listing.php',
 			'CDS_Single'          => 'class-cds-single.php',
 			'CDS_Store_Page'      => 'class-cds-store-page.php',
